@@ -19,7 +19,7 @@ jobs:
     name: Action runtimes
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Reject deprecated JavaScript action runtimes
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -30,7 +30,7 @@ jobs:
     needs: action-runtime-guard
     runs-on: nixos
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: cachix/cachix-action@v17
         with:
           name: paolino
@@ -49,7 +49,7 @@ jobs:
     needs: build-gate
     runs-on: nixos
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: cachix/cachix-action@v17
         with:
           name: paolino
@@ -62,7 +62,7 @@ jobs:
     needs: build-gate
     runs-on: nixos
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: cachix/cachix-action@v17
         with:
           name: paolino
@@ -76,7 +76,7 @@ jobs:
     runs-on: nixos
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: cachix/cachix-action@v17
         with:
           name: paolino
@@ -124,7 +124,7 @@ jobs:
     needs: build-gate
     runs-on: nixos
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: cachix/cachix-action@v17
         with:
           name: paolino
@@ -137,7 +137,7 @@ jobs:
     needs: build-gate
     runs-on: nixos
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: cachix/cachix-action@v17
         with:
           name: paolino
@@ -150,7 +150,7 @@ jobs:
     needs: build-gate
     runs-on: nixos
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: cachix/cachix-action@v17
         with:
           name: paolino
